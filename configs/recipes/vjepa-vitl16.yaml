@@ -1,0 +1,24 @@
+id: vjepa-vitl16
+ledger_row: 6
+family: vjepa
+objective: jepa
+params_M: 305.5
+frames: 16
+stride_frames: 4           # configs/pretrain/vitl16.yaml sampling_rate 4
+source_fps: 30             # VideoMix2M source fps varies [verify]
+visible_margin_frames: 2
+corpus: {k710: 0.335, ssv2: 0.10, howto: 0.565}   # VideoMix2M weights [verify v1 weights; v2 weights shown]
+mask:
+  family: multiblock
+  tubelet: 2
+  patch: 16
+  input: 224
+  blocks:
+    - {num_blocks: 8, spatial_scale: [0.15, 0.15], temporal_scale: [1.0, 1.0], aspect_ratio: [0.75, 1.5]}
+    - {num_blocks: 2, spatial_scale: [0.7, 0.7], temporal_scale: [1.0, 1.0], aspect_ratio: [0.75, 1.5]}
+iterations: 90000          # README model zoo (90K iters, batch 3072); checkpoint epoch 300
+batch: 3072                # checkpoint: batch_size 48 x world_size 64
+native_window: k400
+sources:
+  - https://raw.githubusercontent.com/facebookresearch/jepa/main/configs/pretrain/vitl16.yaml
+  - checkpoints/vjepa1/vitl16.pth.tar (epoch 300, batch 48, world 64)

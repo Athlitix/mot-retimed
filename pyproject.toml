@@ -1,0 +1,39 @@
+[project]
+name = "permahorizon"
+version = "0.0.1"
+description = "Code for 'MOT Ground Truth Is Not Ground Truth for Dynamics': the frame-drop audit, re-timed clocks, exit/occlusion labels and the pre-registered identity probe"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "torch>=2.4",
+  "torchvision",
+  "transformers>=4.53",
+  "timm",
+  "einops",
+  "numpy",
+  "scipy",
+  "pandas",
+  "pyarrow",
+  "pyyaml",
+  "opencv-python-headless",
+  "loguru",
+  "tqdm",
+  "matplotlib",
+  "statsmodels",
+  "huggingface_hub",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

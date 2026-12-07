@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the re-timed clocks, the labels or the code, please cite the paper."
+title: "mot-retimed: re-timed clocks and exit/occlusion labels for DanceTrack and SportsMOT"
+authors:
+  - family-names: Adari
+    given-names: Girish Kumar
+    affiliation: Athlitix Inc.
+repository-code: "https://github.com/Athlitix/mot-retimed"
+license: Apache-2.0
+preferred-citation:
+  type: conference-paper
+  title: "MOT Ground Truth Is Not Ground Truth for Dynamics: A Data Audit and a Pre-registered Identity Probe of Video Models"
+  authors:
+    - family-names: Adari
+      given-names: Girish Kumar
+  collection-title: "Data4VFM Workshop at WACV 2027 (non-archival)"
+  year: 2027

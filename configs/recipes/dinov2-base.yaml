@@ -1,0 +1,7 @@
+id: dinov2-base
+ledger_row: 0
+family: image
+objective: image-ssl
+params_M: 86.6
+frames: 1
+note: E=0 control; single image, no temporal window, so D == 0 at every Delta.

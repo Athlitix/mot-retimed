@@ -1,0 +1,9 @@
+# Clip-length distributions p(T) (seconds) for chi_shot. Lognormal(median, sigma) or fixed.
+# Sources: K400/K710 clips are trimmed to 10 s (Kay et al. 2017); SSv2 mean ~3.8 s, range ~2-6 s
+# (Goyal et al. 2017); HowTo100M videos are minutes long (Miech et al. 2019; avg 6.5 min).
+# Shot boundaries inside long videos are ignored (HowTo100M clips are sampled from whole videos)
+# [verify: shot statistics of HowTo100M]; this only affects chi_shot at long ell.
+k400:  {kind: fixed, T: 10.0, fps: 30, n_videos: 240436}      # n_videos: VideoMAE paper (K400 train) [verify 240,436 vs 241,258]
+k710:  {kind: fixed, T: 10.0, fps: 30, n_videos: 650000}      # [verify] count
+ssv2:  {kind: lognormal, median: 3.7, sigma: 0.3, fps: 12, n_videos: 168913}
+howto: {kind: lognormal, median: 390.0, sigma: 0.6, fps: 30}

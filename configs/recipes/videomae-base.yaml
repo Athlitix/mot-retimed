@@ -1,0 +1,18 @@
+id: videomae-base
+hf_id: MCG-NJU/videomae-base
+ledger_row: 2
+family: videomae
+objective: mae
+params_M: 94.2
+frames: 16
+stride_frames: 4           # run_mae_pretraining.py --sampling_rate 4 (K400 scripts)
+source_fps: 30             # K400 mixed 24-30 fps [verify]; dt = stride/fps
+visible_margin_frames: 2   # k = one tubelet before t_d and after t_r
+corpus: {k400: 1.0}
+mask: {family: tube, ratio: 0.9, tubelet: 2, patch: 16, input: 224}
+epochs: 1600
+windows_per_epoch: 240436  # one clip per video per epoch (num_segments=1) [verify repeated aug]
+native_window: k400
+sources:
+  - https://raw.githubusercontent.com/MCG-NJU/VideoMAE/main/scripts/kinetics/videomae_vit_base_patch16_224_tubemasking_ratio_0.9_epoch_1600/pretrain.sh
+  - HF model card MCG-NJU/videomae-base (1600 ep, K400)

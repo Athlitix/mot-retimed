@@ -1,0 +1,18 @@
+id: videomae-base-ssv2
+hf_id: MCG-NJU/videomae-base-ssv2
+ledger_row: 4
+family: videomae
+objective: mae
+params_M: 94.2
+frames: 16
+stride_frames: 2           # SSv2 scripts --sampling_rate 2
+source_fps: 12
+visible_margin_frames: 2
+corpus: {ssv2: 1.0}
+mask: {family: tube, ratio: 0.9, tubelet: 2, patch: 16, input: 224}
+epochs: 2400
+windows_per_epoch: 168913
+native_window: ssv2
+sources:
+  - https://raw.githubusercontent.com/MCG-NJU/VideoMAE/main/scripts/ssv2/videomae_vit_base_patch16_224_tubemasking_ratio_0.9_epoch_2400/pretrain.sh [verify path]
+  - HF model card MCG-NJU/videomae-base-ssv2 (2400 ep, SSv2)

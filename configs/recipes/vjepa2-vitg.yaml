@@ -1,0 +1,24 @@
+id: vjepa2-vitg
+hf_id: facebook/vjepa2-vitg-fpc64-256
+ledger_row: S1
+family: vjepa2
+objective: jepa
+params_M: 1034               # encoder only, approx [verify]
+source_fps: 4              # sampled at 4 fps (configs: fps 4)
+visible_margin_frames: 2
+corpus: {k710: 0.335, ssv2: 0.10, howto: 0.565}   # pretrain-256px-16f.yaml dataset weights (YT1B/images omitted) [verify]
+mask:
+  family: multiblock
+  tubelet: 2
+  patch: 16
+  input: 256
+  blocks:
+    - {num_blocks: 8, spatial_scale: [0.15, 0.15], temporal_scale: [1.0, 1.0], aspect_ratio: [0.75, 1.5]}
+    - {num_blocks: 2, spatial_scale: [0.7, 0.7], temporal_scale: [1.0, 1.0], aspect_ratio: [0.75, 1.5]}
+phases:                    # dose is a phase mixture (2506.09985 Table 9) [verify iteration split]
+  - {name: primary, frames: 16, iterations: 240000, batch: 3072}
+  - {name: cooldown, frames: 64, iterations: 12000, batch: 3072}
+native_window: vj2
+sources:
+  - https://raw.githubusercontent.com/facebookresearch/vjepa2/main/configs/train/vitl16/pretrain-256px-16f.yaml
+  - https://raw.githubusercontent.com/facebookresearch/vjepa2/main/configs/train/vitl16/cooldown-256px-64f.yaml
