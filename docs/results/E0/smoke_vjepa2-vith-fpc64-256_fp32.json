@@ -1,0 +1,17 @@
+{
+ "hf_token_present": false,
+ "kaggle_secrets_env": [
+  "KAGGLE_USER_SECRETS_TOKEN"
+ ],
+ "model": "facebook/vjepa2-vith-fpc64-256",
+ "dtype": "torch.float32",
+ "load_s": 2.0,
+ "enc_s": 7.552,
+ "pred_s": 7.918,
+ "enc_finite": true,
+ "pred_finite": true,
+ "enc_absmax": 36.11396789550781,
+ "s": 0.08795666694641113,
+ "pred_vs_target_cos": 0.5886227488517761,
+ "peak_mem_GB": 3.22
+}

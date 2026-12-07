@@ -1,0 +1,23 @@
+{
+ "m": 12,
+ "members": {
+  "(b)(i)": false,
+  "(b)(ii)": false,
+  "intervention x3": "not evaluable (counted as not rejected, A4 item 2)",
+  "(a) x3": "not evaluable (no localised knee in any (a) pair)",
+  "(c) x6": "null / not identifiable"
+ },
+ "rejected": 0,
+ "tau_H1": "not computable (0 localised knees at native windows; 1 localised at a matched window: videomae-base-ssv2/m2 (sign-form insensitive (S-ctrl S fail), 0.82 s [0.32, 1.12]; exploratory))",
+ "exploratory_looks": {
+  "row_level_G0_tests": 27,
+  "row_G0_lower_bound_gt_0": 6,
+  "expected_under_null_one_sided_2.5pct": 0.68,
+  "b_window_looks": 6,
+  "per_bin_cells": "many (descriptive only)",
+  "localised_knees": [
+   "videomae-base-ssv2/m2: 0.82 s [0.32, 1.12] (sign-form insensitive (S-ctrl S fail))"
+  ],
+  "h1_status_note": "h1_pairs.csv statuses are a post-hoc measurability reading; H1 as pre-registered (knee ordering) is not computable"
+ }
+}

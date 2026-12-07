@@ -1,0 +1,23 @@
+{
+ "m2": {
+  "n": 115,
+  "occ": 67,
+  "oov": 48,
+  "nonretimable": 6,
+  "ids_sha256": "808aee1b1d5f9cba142ff43b64d3a1942229a56c8b8b9af206550b476c30219a"
+ },
+ "m4": {
+  "n": 318,
+  "occ": 143,
+  "oov": 175,
+  "nonretimable": 39,
+  "ids_sha256": "f079d1fdcabf6ac7bfbb032dd8fa5093fac2e57cca904b7ec006d814168bba13"
+ },
+ "m8": {
+  "n": 507,
+  "occ": 183,
+  "oov": 324,
+  "nonretimable": 75,
+  "ids_sha256": "6f699dfa1277ab821e5ddd4e5caa252504b8a461f0b148c8c13c998611db9f1a"
+ }
+}

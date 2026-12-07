@@ -1,0 +1,7 @@
+model,window,n,acc_full,acc_abl,margin_full,margin_abl
+vjepa2-vitl,m2,20,0.550,0.550,0.00975,0.00919
+vjepa2-vitl,m4,20,0.400,0.400,0.00237,0.00170
+vjepa2-vitl-blank,m2,20,0.600,0.600,0.00859,0.00800
+vjepa2-vitl-blank,m4,20,0.400,0.350,-0.00037,-0.00118
+vjepa2-vitl-leaky,m2,20,0.550,0.600,0.00881,0.00779
+vjepa2-vitl-leaky,m4,20,0.350,0.350,0.00134,-0.00023

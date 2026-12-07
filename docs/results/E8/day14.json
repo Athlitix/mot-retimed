@@ -1,0 +1,10 @@
+{
+ "G1": true,
+ "G2": true,
+ "G3_direction": true,
+ "G3_2sigma": false,
+ "G3_null_pass_probability": "15/16",
+ "G4": "not evaluable (A4)",
+ "GO": true,
+ "note": "GO by the letter only: G3-by-direction passes under the null with probability 15/16; substantive outcome is not-G3 and G4 not evaluable -> C5-led (user decision 2026-10-20)."
+}

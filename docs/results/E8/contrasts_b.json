@@ -1,0 +1,61 @@
+{
+ "b_i_K400_1600_vs_800": {
+  "native (pre-registered)": {
+   "n": 890,
+   "diff": -6.497971127542218e-05,
+   "lo95": -0.0009976258823710881,
+   "hi95": 0.0007989992360385605,
+   "pass_2sigma_one_sided": false,
+   "direction_ok": false,
+   "MDE_2.8se": 0.0012908627426898524
+  },
+  "m2 (secondary)": {
+   "n": 890,
+   "diff": -0.00021159277203377713,
+   "lo95": -0.001148779372988122,
+   "hi95": 0.0006869318118590985,
+   "pass_2sigma_one_sided": false,
+   "direction_ok": false,
+   "MDE_2.8se": 0.0013193010044146314
+  },
+  "m4 (exploratory: not a pre-registered (b) window)": {
+   "n": 380,
+   "diff": -0.0013599260857230738,
+   "lo95": -0.002390027183451151,
+   "hi95": -0.00038278705587512586,
+   "pass_2sigma_one_sided": false,
+   "direction_ok": false,
+   "MDE_2.8se": 0.0014272672416534033
+  }
+ },
+ "b_ii_SSv2_2400_vs_800": {
+  "native (pre-registered)": {
+   "n": 889,
+   "diff": 0.0003844993723256784,
+   "lo95": -0.00027512514249278133,
+   "hi95": 0.0010419255552061228,
+   "pass_2sigma_one_sided": false,
+   "direction_ok": true,
+   "MDE_2.8se": 0.0009479482538262926
+  },
+  "m2 (secondary)": {
+   "n": 890,
+   "diff": 0.0004950288976176402,
+   "lo95": -0.00020291405614842188,
+   "hi95": 0.001229844691043489,
+   "pass_2sigma_one_sided": false,
+   "direction_ok": true,
+   "MDE_2.8se": 0.0010285961348124638
+  },
+  "m4 (exploratory: not a pre-registered (b) window)": {
+   "n": 380,
+   "diff": 0.0003826826810836792,
+   "lo95": -0.0007113004789540642,
+   "hi95": 0.0014765066457422154,
+   "pass_2sigma_one_sided": false,
+   "direction_ok": true,
+   "MDE_2.8se": 0.0015793111110036693
+  }
+ },
+ "b_iii_intervention": "not evaluable (Amendment 4: step-0 student fails S-ctrl (M) on m4 at 160 and 224 px)"
+}

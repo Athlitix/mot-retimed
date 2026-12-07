@@ -1,0 +1,146 @@
+{
+ "n_within_rows": 5960,
+ "n_ledger_rows": 6921,
+ "n_episodes": 1670,
+ "within_family_models": [
+  "pi_a-s0-40k",
+  "pi_ctrl-s0-40k",
+  "pi_star-s0-40k",
+  "videomae-base",
+  "videomae-base-short",
+  "vits-step0"
+ ],
+ "distinct_dose_values_ledger": 6,
+ "student_rows_included": true,
+ "rivals": {
+  "A13_no_labelled": "not identifiable (1 dose value(s) within family after excluding S-fail and student rows: videomae-base-short)",
+  "all": {
+   "var_mu_over_var_y_dose": 0.0013124319426050773,
+   "rate_only": {
+    "dLL": 3.021565324779658,
+    "dAIC": -6.043130649559316,
+    "vuong_z": 1.5331828061322048,
+    "p_one_sided": 0.06261540972390267,
+    "n_rows": 6921,
+    "n_episodes": 1670
+   },
+   "span_only": {
+    "dLL": 0.3586635776227922,
+    "dAIC": -0.7173271552455844,
+    "vuong_z": 0.4062600980031929,
+    "p_one_sided": 0.3422757502563287,
+    "n_rows": 6921,
+    "n_episodes": 1670
+   },
+   "dmask": {
+    "dLL": -0.16488275413576048,
+    "dAIC": 0.32976550827152096,
+    "vuong_z": -0.23199358536722328,
+    "p_one_sided": 0.5917285019801406,
+    "n_rows": 6921,
+    "n_episodes": 1670
+   },
+   "params": "not identifiable within family (constant covariate over the within-family rows)",
+   "context": "not identifiable within family (constant covariate over the within-family rows)",
+   "objective": "not identifiable within family (constant covariate over the within-family rows)"
+  }
+ },
+ "covariate_correlation": {
+  "dose": {
+   "dose": 1.0,
+   "rate_only": 0.45,
+   "span_only": 0.465,
+   "dmask": 0.826,
+   "params": 0.332,
+   "context": 0.149,
+   "objective": 0.197
+  },
+  "rate_only": {
+   "dose": 0.45,
+   "rate_only": 1.0,
+   "span_only": 0.958,
+   "dmask": 0.292,
+   "params": 0.499,
+   "context": 0.698,
+   "objective": 0.555
+  },
+  "span_only": {
+   "dose": 0.465,
+   "rate_only": 0.958,
+   "span_only": 1.0,
+   "dmask": 0.299,
+   "params": 0.541,
+   "context": 0.752,
+   "objective": 0.605
+  },
+  "dmask": {
+   "dose": 0.826,
+   "rate_only": 0.292,
+   "span_only": 0.299,
+   "dmask": 1.0,
+   "params": 0.3,
+   "context": 0.08,
+   "objective": 0.116
+  },
+  "params": {
+   "dose": 0.332,
+   "rate_only": 0.499,
+   "span_only": 0.541,
+   "dmask": 0.3,
+   "params": 1.0,
+   "context": 0.433,
+   "objective": 0.685
+  },
+  "context": {
+   "dose": 0.149,
+   "rate_only": 0.698,
+   "span_only": 0.752,
+   "dmask": 0.08,
+   "params": 0.433,
+   "context": 1.0,
+   "objective": 0.691
+  },
+  "objective": {
+   "dose": 0.197,
+   "rate_only": 0.555,
+   "span_only": 0.605,
+   "dmask": 0.116,
+   "params": 0.685,
+   "context": 0.691,
+   "objective": 1.0
+  }
+ },
+ "alpha_beta_dose": [
+  -196070.22344793665,
+  13865.00144853388
+ ],
+ "alpha_beta_dose_boot95": {
+  "alpha": [
+   -769122.9136447286,
+   -184149.12035420726
+  ],
+  "beta": [
+   13359.1697338433,
+   56195.13162552858
+  ]
+ },
+ "alpha_beta_note": "not separately identifiable within family (ridge: alpha ~ -beta * mean dose); not a paper number. Report only var(mu)/var(y) and the LR tests",
+ "distinct_dose_values_total": 9,
+ "A13_note": "A13 excludes every row labelled instrument-insensitive or sign-form insensitive (Amendment 3 item 5) and the student rows (Amendment 4 item 2, Day-14 R1(c)), from the within-family fit and the ledger",
+ "LR_rate_only": {
+  "gamma_chi2": 0.7658464789710706,
+  "gamma_p": 0.3815050522554966,
+  "beta_chi2": 1.2259344949852675,
+  "beta_p": 0.2681991413677304,
+  "df": 1,
+  "n_rows": 12881
+ },
+ "LR_span_only": {
+  "gamma_chi2": 0.265719241273473,
+  "gamma_p": 0.6062179055702144,
+  "beta_chi2": 0.2864526186021976,
+  "beta_p": 0.5925027954301005,
+  "df": 1,
+  "n_rows": 12881
+ }
+}

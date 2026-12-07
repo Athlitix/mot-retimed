@@ -1,0 +1,9 @@
+{
+ "n": 20,
+ "leak_contrast_mean": 0.0033737942576408386,
+ "leak_contrast_se": 0.0013709395459214294,
+ "acc_leaky_inA": 0.55,
+ "acc_leaky_inB": 0.55,
+ "acc_drop": 0.55,
+ "mean_drop": 0.009750109910964967
+}

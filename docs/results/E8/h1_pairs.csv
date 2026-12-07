@@ -1,0 +1,13 @@
+predicted_longer,predicted_shorter,measurable_longer,measurable_shorter,status,label_longer,label_shorter
+vjepa2-vitl,videomae-base-short,False,True,contradicted at measurability level,sign-form insensitive (S-ctrl S fail),ok
+vjepa2-vitl,videomae-base,False,True,contradicted at measurability level,sign-form insensitive (S-ctrl S fail),sign-form insensitive (S-ctrl S fail)
+vjepa2-vitl,videomae-base-short-ssv2,False,False,both unmeasurable: unresolved,sign-form insensitive (S-ctrl S fail),sign-form insensitive (S-ctrl S fail)
+vjepa2-vitl,videomae-base-ssv2,False,False,both unmeasurable: unresolved,sign-form insensitive (S-ctrl S fail),sign-form insensitive (S-ctrl S fail)
+vjepa2-vitl,vjepa-vitl16,False,False,both unmeasurable: unresolved,sign-form insensitive (S-ctrl S fail),ok
+videomae-base-ssv2,videomae-base-short,False,True,contradicted at measurability level,sign-form insensitive (S-ctrl S fail),ok
+videomae-base-ssv2,videomae-base,False,True,contradicted at measurability level,sign-form insensitive (S-ctrl S fail),sign-form insensitive (S-ctrl S fail)
+videomae-base-ssv2,videomae-base-short-ssv2,False,False,both unmeasurable: unresolved,sign-form insensitive (S-ctrl S fail),sign-form insensitive (S-ctrl S fail)
+videomae-base-ssv2,vjepa-vitl16,False,False,both unmeasurable: unresolved,sign-form insensitive (S-ctrl S fail),ok
+videomae-base,videomae-base-short,True,True,both measurable: unresolved,sign-form insensitive (S-ctrl S fail),ok
+videomae-base,vjepa-vitl16,True,False,consistent at measurability level,sign-form insensitive (S-ctrl S fail),ok
+vjepa-vitl16,videomae-base-short,False,True,contradicted at measurability level,ok,ok

@@ -1,0 +1,226 @@
+{
+ "A4_high_minus_low_h": {
+  "videomae-base-short": {
+   "diff": -6.137367340566541e-05,
+   "se": 0.0010926074497921137
+  },
+  "videomae-base": {
+   "diff": -0.00027383001215393213,
+   "se": 0.0008513577618777302
+  },
+  "videomae-large": {
+   "diff": -0.00209224332987286,
+   "se": 0.0016941353951067226
+  },
+  "videomae-base-short-ssv2": {
+   "diff": 0.0007543105624361671,
+   "se": 0.0007742107722210862
+  },
+  "videomae-base-ssv2": {
+   "diff": -0.00022360084142018018,
+   "se": 0.0007614246449134209
+  },
+  "vjepa-vitl16": {
+   "diff": -0.0005770567082165788,
+   "se": 0.00040523094874720864
+  },
+  "vjepa2-vitl": {
+   "diff": 9.868374320335153e-06,
+   "se": 9.191104749118897e-05
+  }
+ },
+ "A8_drop_nonretimable": {
+  "videomae-base-short": {
+   "pooled_margin_all": 0.0012815984941664197,
+   "pooled_margin_drop": 0.0012751659038058943,
+   "n_dropped": 14
+  },
+  "videomae-base": {
+   "pooled_margin_all": 0.0011015753391732527,
+   "pooled_margin_drop": 0.0011355120725805973,
+   "n_dropped": 14
+  },
+  "videomae-large": {
+   "pooled_margin_all": 0.001209174837972143,
+   "pooled_margin_drop": 0.0012030143327887272,
+   "n_dropped": 14
+  },
+  "videomae-base-short-ssv2": {
+   "pooled_margin_all": 8.772383444011211e-05,
+   "pooled_margin_drop": 9.257785845636753e-05,
+   "n_dropped": 22
+  },
+  "videomae-base-ssv2": {
+   "pooled_margin_all": 0.00045020142570137975,
+   "pooled_margin_drop": 0.00046359791475183824,
+   "n_dropped": 22
+  },
+  "vjepa-vitl16": {
+   "pooled_margin_all": 0.00035047039316205556,
+   "pooled_margin_drop": 0.00034086510192516236,
+   "n_dropped": 14
+  },
+  "vjepa2-vitl": {
+   "pooled_margin_all": -3.070518618724385e-05,
+   "pooled_margin_drop": -3.819514976922497e-05,
+   "n_dropped": 108
+  },
+  "vjepa2-vith": {
+   "pooled_margin_all": -6.436336756375066e-05,
+   "pooled_margin_drop": -5.884780440219613e-05,
+   "n_dropped": 39
+  },
+  "vjepa2-vitg": {
+   "pooled_margin_all": -1.4049110462397881e-05,
+   "pooled_margin_drop": -9.42195224207501e-06,
+   "n_dropped": 39
+  }
+ },
+ "A2_encoder_side": {
+  "videomae-base-short": {
+   "g_enc_continuous": -2.2230623978112133e-05,
+   "ci": [
+    -0.00024664777473275886,
+    0.00019803144074425868
+   ],
+   "form": "enc_ctx - enc_pf (pre-registered)"
+  },
+  "videomae-base": {
+   "g_enc_continuous": 0.00030217220630551794,
+   "ci": [
+    -0.00011541961351247452,
+    0.0007235856099766854
+   ],
+   "form": "enc_ctx - enc_pf (pre-registered)"
+  },
+  "videomae-large": {
+   "g_enc_continuous": 0.001096196325835336,
+   "ci": [
+    -0.00011506848318627706,
+    0.002297333431887411
+   ],
+   "form": "enc_ctx - enc_pf (pre-registered)"
+  },
+  "videomae-base-short-ssv2": {
+   "g_enc_continuous": 6.32926763455508e-05,
+   "ci": [
+    -0.00014318032736327147,
+    0.00027165757878111897
+   ],
+   "form": "enc_ctx - enc_pf (pre-registered)"
+  },
+  "videomae-base-ssv2": {
+   "g_enc_continuous": 0.0003228644149391049,
+   "ci": [
+    -6.552814179048396e-05,
+    0.0007071155233365468
+   ],
+   "form": "enc_ctx - enc_pf (pre-registered)"
+  },
+  "vjepa-vitl16": {
+   "enc_ctx": 0.0006408518660440429,
+   "ci": [
+    -0.0012998886320782803,
+    0.0025682268067827364
+   ],
+   "form": "appearance match, no per-frame baseline (not a gain)"
+  },
+  "vjepa2-vitl": {
+   "enc_ctx": 0.010099567382858618,
+   "ci": [
+    0.00837039602132247,
+    0.011893927767898547
+   ],
+   "form": "appearance match, no per-frame baseline (not a gain)"
+  },
+  "vjepa2-vith": {
+   "enc_ctx": 0.00743243697417934,
+   "ci": [
+    0.0048479579914332055,
+    0.010153809462141429
+   ],
+   "form": "appearance match, no per-frame baseline (not a gain)"
+  },
+  "vjepa2-vitg": {
+   "enc_ctx": 0.008293664797790368,
+   "ci": [
+    0.005812821636467627,
+    0.01086143510848984
+   ],
+   "form": "appearance match, no per-frame baseline (not a gain)"
+  }
+ },
+ "A1_matched_vs_native": {
+  "videomae-base-short": {
+   "k400": 0.0012815984941664197,
+   "m2": 0.0013695768384821086,
+   "m4": 0.001168840352306301
+  },
+  "videomae-base": {
+   "k400": 0.0011015753391732527,
+   "m2": 0.0010587177694044532,
+   "m4": 0.0002666022734257745
+  },
+  "videomae-large": {
+   "k400": 0.001209174837972143,
+   "m2": 0.0009992167303457806,
+   "m4": 0.0008677996855723871
+  },
+  "videomae-base-short-ssv2": {
+   "ssv2": 8.772383444011211e-05,
+   "m2": 0.0005079394438451388,
+   "m4": -8.031201552045738e-05
+  },
+  "videomae-base-ssv2": {
+   "ssv2": 0.00045020142570137975,
+   "m2": 0.0009265698567785397,
+   "m4": 0.00033580844166871505
+  },
+  "vjepa-vitl16": {
+   "k400": 0.00035047039316205556,
+   "m2": 0.00033600808996142763,
+   "m4": 0.0003600020752321172
+  },
+  "vjepa2-vitl": {
+   "vj2": -3.070518618724385e-05,
+   "m2": 0.000204371482836277,
+   "m4": 4.2427479205959635e-05
+  },
+  "vjepa2-vith": {
+   "vj2": -6.436336756375066e-05,
+   "m2": -8.86390008122088e-05
+  },
+  "vjepa2-vitg": {
+   "vj2": -1.4049110462397881e-05,
+   "m2": -9.52538237514266e-05
+  }
+ },
+ "A10_delta": {
+  "videomae-base-short": {
+   "stationary": 0.00259023888514993,
+   "n_st": 549,
+   "displaced": 0.00020769180560147637,
+   "n_dp": 669,
+   "diff": 0.0023825470795484534,
+   "ci": [
+    0.0003149489626443169,
+    0.004450145196452589
+   ],
+   "ratio": 12.47155070778352,
+   "prereg": "a large \u03b4 effect would count against the kernel (prereg \u00a75, P-tube)"
+  },
+  "videomae-base": {
+   "stationary": 0.001687514923092229,
+   "n_st": 549,
+   "displaced": 0.0006207370259123889,
+   "n_dp": 669,
+   "diff": 0.00106677789717984,
+   "ci": [
+    -0.0004385228590051255,
+    0.0025720786533648056
+   ],
+   "ratio": 2.7185665630495284,
+   "prereg": "a large \u03b4 effect would count against the kernel (prereg \u00a75, P-tube)"
+  }
+ }
+}

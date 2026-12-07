@@ -1,0 +1,455 @@
+{
+ "T": 0.10495518600542772,
+ "ece": 0.05833361376653971,
+ "n_cal": 218,
+ "h_tercile_edges": [
+  2.6084410051533835,
+  3.213804136324254
+ ],
+ "partition": {
+  "dancetrack/dancetrack0001": "pool",
+  "dancetrack/dancetrack0002": "pool",
+  "dancetrack/dancetrack0006": "pool",
+  "dancetrack/dancetrack0008": "pool",
+  "dancetrack/dancetrack0012": "pool",
+  "dancetrack/dancetrack0015": "held",
+  "dancetrack/dancetrack0016": "held",
+  "dancetrack/dancetrack0020": "held",
+  "dancetrack/dancetrack0023": "held",
+  "dancetrack/dancetrack0024": "held",
+  "dancetrack/dancetrack0027": "pool",
+  "dancetrack/dancetrack0029": "pool",
+  "dancetrack/dancetrack0032": "held",
+  "dancetrack/dancetrack0033": "held",
+  "dancetrack/dancetrack0037": "held",
+  "dancetrack/dancetrack0039": "held",
+  "dancetrack/dancetrack0044": "held",
+  "dancetrack/dancetrack0045": "pool",
+  "dancetrack/dancetrack0049": "pool",
+  "dancetrack/dancetrack0051": "held",
+  "dancetrack/dancetrack0052": "pool",
+  "dancetrack/dancetrack0053": "held",
+  "dancetrack/dancetrack0055": "pool",
+  "dancetrack/dancetrack0057": "pool",
+  "dancetrack/dancetrack0061": "pool",
+  "dancetrack/dancetrack0062": "held",
+  "dancetrack/dancetrack0066": "pool",
+  "dancetrack/dancetrack0068": "pool",
+  "dancetrack/dancetrack0069": "pool",
+  "dancetrack/dancetrack0072": "held",
+  "dancetrack/dancetrack0074": "pool",
+  "dancetrack/dancetrack0075": "held",
+  "dancetrack/dancetrack0080": "held",
+  "dancetrack/dancetrack0082": "held",
+  "dancetrack/dancetrack0083": "pool",
+  "dancetrack/dancetrack0086": "held",
+  "dancetrack/dancetrack0087": "held",
+  "dancetrack/dancetrack0096": "pool",
+  "dancetrack/dancetrack0098": "pool",
+  "dancetrack/dancetrack0099": "held",
+  "sportsmot/v_-6Os86HzwCs_c001": "pool",
+  "sportsmot/v_-6Os86HzwCs_c003": "held",
+  "sportsmot/v_-6Os86HzwCs_c007": "pool",
+  "sportsmot/v_-6Os86HzwCs_c009": "pool",
+  "sportsmot/v_1LwtoLPw2TU_c006": "held",
+  "sportsmot/v_1LwtoLPw2TU_c012": "held",
+  "sportsmot/v_1LwtoLPw2TU_c014": "pool",
+  "sportsmot/v_1LwtoLPw2TU_c016": "held",
+  "sportsmot/v_1yHWGw8DH4A_c029": "pool",
+  "sportsmot/v_1yHWGw8DH4A_c047": "pool",
+  "sportsmot/v_1yHWGw8DH4A_c077": "pool",
+  "sportsmot/v_1yHWGw8DH4A_c601": "held",
+  "sportsmot/v_1yHWGw8DH4A_c609": "pool",
+  "sportsmot/v_1yHWGw8DH4A_c610": "pool",
+  "sportsmot/v_2j7kLB-vEEk_c001": "pool",
+  "sportsmot/v_2j7kLB-vEEk_c002": "pool",
+  "sportsmot/v_2j7kLB-vEEk_c005": "held",
+  "sportsmot/v_2j7kLB-vEEk_c007": "pool",
+  "sportsmot/v_2j7kLB-vEEk_c009": "held",
+  "sportsmot/v_2j7kLB-vEEk_c010": "held",
+  "sportsmot/v_4LXTUim5anY_c002": "pool",
+  "sportsmot/v_4LXTUim5anY_c003": "pool",
+  "sportsmot/v_4LXTUim5anY_c010": "held",
+  "sportsmot/v_4LXTUim5anY_c012": "held",
+  "sportsmot/v_4LXTUim5anY_c013": "held",
+  "sportsmot/v_ApPxnw_Jffg_c001": "pool",
+  "sportsmot/v_ApPxnw_Jffg_c002": "held",
+  "sportsmot/v_ApPxnw_Jffg_c009": "held",
+  "sportsmot/v_ApPxnw_Jffg_c015": "pool",
+  "sportsmot/v_ApPxnw_Jffg_c016": "pool",
+  "sportsmot/v_CW0mQbgYIF4_c004": "pool",
+  "sportsmot/v_CW0mQbgYIF4_c005": "held",
+  "sportsmot/v_CW0mQbgYIF4_c006": "held",
+  "sportsmot/v_Dk3EpDDa3o0_c002": "pool",
+  "sportsmot/v_Dk3EpDDa3o0_c007": "pool",
+  "sportsmot/v_HdiyOtliFiw_c003": "held",
+  "sportsmot/v_HdiyOtliFiw_c004": "held",
+  "sportsmot/v_HdiyOtliFiw_c008": "held",
+  "sportsmot/v_HdiyOtliFiw_c010": "held",
+  "sportsmot/v_HdiyOtliFiw_c602": "held",
+  "sportsmot/v_dChHNGIfm4Y_c003": "pool",
+  "sportsmot/v_gQNyhv8y0QY_c003": "pool",
+  "sportsmot/v_gQNyhv8y0QY_c012": "pool",
+  "sportsmot/v_gQNyhv8y0QY_c013": "held",
+  "sportsmot/v_iIxMOsCGH58_c013": "pool"
+ },
+ "n_readout": 2298,
+ "n_dev": 300,
+ "n_test": 1998,
+ "test_id_sha256": "146ae437ad379129db5c9136debf7fb425ba5789c643c26a3b730be1b307981a",
+ "dev_id_sha256": "1fef32c52068c22bd36c8c4b4871d683e8bb34425b31bdd4c9a3ad1b391c3c07",
+ "excluded_empty_B_e": 0,
+ "excluded_no_source_frame": 210,
+ "counts": [
+  {
+   "role": "dev",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 0,
+   "n": 40
+  },
+  {
+   "role": "dev",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 1,
+   "n": 64
+  },
+  {
+   "role": "dev",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 2,
+   "n": 47
+  },
+  {
+   "role": "dev",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 3,
+   "n": 23
+  },
+  {
+   "role": "dev",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 4,
+   "n": 13
+  },
+  {
+   "role": "dev",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 5,
+   "n": 7
+  },
+  {
+   "role": "dev",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 6,
+   "n": 2
+  },
+  {
+   "role": "dev",
+   "dataset": "dancetrack",
+   "cls": "oov",
+   "bin": 2,
+   "n": 1
+  },
+  {
+   "role": "dev",
+   "dataset": "dancetrack",
+   "cls": "oov",
+   "bin": 4,
+   "n": 2
+  },
+  {
+   "role": "dev",
+   "dataset": "dancetrack",
+   "cls": "oov",
+   "bin": 5,
+   "n": 1
+  },
+  {
+   "role": "dev",
+   "dataset": "sportsmot",
+   "cls": "occ",
+   "bin": 1,
+   "n": 1
+  },
+  {
+   "role": "dev",
+   "dataset": "sportsmot",
+   "cls": "occ",
+   "bin": 2,
+   "n": 1
+  },
+  {
+   "role": "dev",
+   "dataset": "sportsmot",
+   "cls": "occ",
+   "bin": 3,
+   "n": 1
+  },
+  {
+   "role": "dev",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 1,
+   "n": 1
+  },
+  {
+   "role": "dev",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 2,
+   "n": 3
+  },
+  {
+   "role": "dev",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 3,
+   "n": 7
+  },
+  {
+   "role": "dev",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 4,
+   "n": 21
+  },
+  {
+   "role": "dev",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 5,
+   "n": 32
+  },
+  {
+   "role": "dev",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 6,
+   "n": 26
+  },
+  {
+   "role": "dev",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 7,
+   "n": 7
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 0,
+   "n": 309
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 1,
+   "n": 501
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 2,
+   "n": 363
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 3,
+   "n": 178
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 4,
+   "n": 104
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 5,
+   "n": 53
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 6,
+   "n": 12
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "occ",
+   "bin": 7,
+   "n": 3
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "oov",
+   "bin": 1,
+   "n": 1
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "oov",
+   "bin": 2,
+   "n": 5
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "oov",
+   "bin": 3,
+   "n": 3
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "oov",
+   "bin": 4,
+   "n": 13
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "oov",
+   "bin": 5,
+   "n": 6
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "oov",
+   "bin": 6,
+   "n": 2
+  },
+  {
+   "role": "test",
+   "dataset": "dancetrack",
+   "cls": "oov",
+   "bin": 7,
+   "n": 1
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "occ",
+   "bin": 0,
+   "n": 2
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "occ",
+   "bin": 1,
+   "n": 2
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "occ",
+   "bin": 2,
+   "n": 4
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "occ",
+   "bin": 3,
+   "n": 2
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "occ",
+   "bin": 4,
+   "n": 2
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "occ",
+   "bin": 5,
+   "n": 1
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "occ",
+   "bin": 6,
+   "n": 1
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 0,
+   "n": 2
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 1,
+   "n": 4
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 2,
+   "n": 12
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 3,
+   "n": 31
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 4,
+   "n": 93
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 5,
+   "n": 145
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 6,
+   "n": 114
+  },
+  {
+   "role": "test",
+   "dataset": "sportsmot",
+   "cls": "oov",
+   "bin": 7,
+   "n": 29
+  }
+ ]
+}

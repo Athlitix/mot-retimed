@@ -1,0 +1,48 @@
+{
+ "plan": "prereg/PLAN_E14_2026-10-21.md + AMENDMENT_E14 (exploratory)",
+ "B": 10000,
+ "n_cells": 10,
+ "n_claims": 3,
+ "affected": {
+  "sportsmot": [
+   "v_00HRwkvvjtQ_c005",
+   "v_00HRwkvvjtQ_c008",
+   "v_00HRwkvvjtQ_c011",
+   "v_0kUtTtmLaJA_c004",
+   "v_0kUtTtmLaJA_c005",
+   "v_0kUtTtmLaJA_c006",
+   "v_0kUtTtmLaJA_c007",
+   "v_0kUtTtmLaJA_c008",
+   "v_0kUtTtmLaJA_c010",
+   "v_ITo3sCnpw_k_c007",
+   "v_ITo3sCnpw_k_c010",
+   "v_ITo3sCnpw_k_c011",
+   "v_ITo3sCnpw_k_c012"
+  ],
+  "dancetrack": [
+   "dancetrack0004",
+   "dancetrack0005",
+   "dancetrack0007",
+   "dancetrack0010",
+   "dancetrack0014",
+   "dancetrack0019",
+   "dancetrack0025",
+   "dancetrack0026",
+   "dancetrack0030",
+   "dancetrack0034",
+   "dancetrack0041",
+   "dancetrack0043",
+   "dancetrack0047",
+   "dancetrack0058",
+   "dancetrack0063",
+   "dancetrack0065",
+   "dancetrack0073",
+   "dancetrack0077",
+   "dancetrack0079",
+   "dancetrack0081",
+   "dancetrack0090",
+   "dancetrack0094",
+   "dancetrack0097"
+  ]
+ }
+}

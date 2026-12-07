@@ -1,0 +1,80 @@
+{
+ "all_pass": true,
+ "rows": [
+  {
+   "id": "MCG-NJU/videomae-base-short",
+   "missing_keys": [],
+   "unexpected_keys": [],
+   "n_decoder_tensors": 64,
+   "decoder_params_M": 7.69,
+   "total_params_M": 94.21,
+   "decoder_layers": 4,
+   "hidden": 768,
+   "num_frames": 16,
+   "tubelet": 2,
+   "norm_pix_loss": true,
+   "image_size": 224,
+   "pass": true
+  },
+  {
+   "id": "MCG-NJU/videomae-base",
+   "missing_keys": [],
+   "unexpected_keys": [],
+   "n_decoder_tensors": 64,
+   "decoder_params_M": 7.69,
+   "total_params_M": 94.21,
+   "decoder_layers": 4,
+   "hidden": 768,
+   "num_frames": 16,
+   "tubelet": 2,
+   "norm_pix_loss": true,
+   "image_size": 224,
+   "pass": true
+  },
+  {
+   "id": "MCG-NJU/videomae-base-short-ssv2",
+   "missing_keys": [],
+   "unexpected_keys": [],
+   "n_decoder_tensors": 64,
+   "decoder_params_M": 7.69,
+   "total_params_M": 94.21,
+   "decoder_layers": 4,
+   "hidden": 768,
+   "num_frames": 16,
+   "tubelet": 2,
+   "norm_pix_loss": true,
+   "image_size": 224,
+   "pass": true
+  },
+  {
+   "id": "MCG-NJU/videomae-base-ssv2",
+   "missing_keys": [],
+   "unexpected_keys": [],
+   "n_decoder_tensors": 64,
+   "decoder_params_M": 7.69,
+   "total_params_M": 94.21,
+   "decoder_layers": 4,
+   "hidden": 768,
+   "num_frames": 16,
+   "tubelet": 2,
+   "norm_pix_loss": true,
+   "image_size": 224,
+   "pass": true
+  },
+  {
+   "id": "MCG-NJU/videomae-large",
+   "missing_keys": [],
+   "unexpected_keys": [],
+   "n_decoder_tensors": 184,
+   "decoder_params_M": 38.61,
+   "total_params_M": 343.0,
+   "decoder_layers": 12,
+   "hidden": 1024,
+   "num_frames": 16,
+   "tubelet": 2,
+   "norm_pix_loss": true,
+   "image_size": 224,
+   "pass": true
+  }
+ ]
+}

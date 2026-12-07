@@ -1,0 +1,105 @@
+{
+ "note": "descriptive (A4 item 5d); 128 held clips, norm-pix loss, fixed masks. step-0 was pre-trained at 224 px and never trained at 160 px; arms were trained at 160 px; no row compares a model with step-0 at a shared training resolution; the 2026-10-19 health rule applies at 160 px only and does not fire.",
+ "rows": [
+  {
+   "model": "step0",
+   "size": 160,
+   "held_loss": 0.9671773388981819
+  },
+  {
+   "model": "pi_star-s0",
+   "size": 160,
+   "held_loss": 0.8944651633501053
+  },
+  {
+   "model": "pi_star-s1",
+   "size": 160,
+   "held_loss": 0.8964074105024338
+  },
+  {
+   "model": "pi_star-s2",
+   "size": 160,
+   "held_loss": 0.8950208947062492
+  },
+  {
+   "model": "pi_ctrl-s0",
+   "size": 160,
+   "held_loss": 0.8717954605817795
+  },
+  {
+   "model": "pi_ctrl-s1",
+   "size": 160,
+   "held_loss": 0.8712700977921486
+  },
+  {
+   "model": "pi_ctrl-s2",
+   "size": 160,
+   "held_loss": 0.8728550970554352
+  },
+  {
+   "model": "pi_a-s0",
+   "size": 160,
+   "held_loss": 0.8639482036232948
+  },
+  {
+   "model": "pi_a-s1",
+   "size": 160,
+   "held_loss": 0.8608820363879204
+  },
+  {
+   "model": "pi_a-s2",
+   "size": 160,
+   "held_loss": 0.8597315773367882
+  },
+  {
+   "model": "step0",
+   "size": 224,
+   "held_loss": 0.7605795413255692
+  },
+  {
+   "model": "pi_star-s0",
+   "size": 224,
+   "held_loss": 0.9872503280639648
+  },
+  {
+   "model": "pi_star-s1",
+   "size": 224,
+   "held_loss": 0.9835181683301926
+  },
+  {
+   "model": "pi_star-s2",
+   "size": 224,
+   "held_loss": 0.9825592339038849
+  },
+  {
+   "model": "pi_ctrl-s0",
+   "size": 224,
+   "held_loss": 0.9759008884429932
+  },
+  {
+   "model": "pi_ctrl-s1",
+   "size": 224,
+   "held_loss": 0.9756219312548637
+  },
+  {
+   "model": "pi_ctrl-s2",
+   "size": 224,
+   "held_loss": 0.9767702147364616
+  },
+  {
+   "model": "pi_a-s0",
+   "size": 224,
+   "held_loss": 0.9778133854269981
+  },
+  {
+   "model": "pi_a-s1",
+   "size": 224,
+   "held_loss": 0.9765713512897491
+  },
+  {
+   "model": "pi_a-s2",
+   "size": 224,
+   "held_loss": 0.9775705635547638
+  }
+ ]
+}

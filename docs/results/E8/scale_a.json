@@ -1,0 +1,92 @@
+{
+ "vjepa2_H_over_L": {
+  "vj2": {
+   "TOST_knee_ratio": "not evaluable (knee not localised in both rows of the pair)",
+   "pooled_margin_diff_descriptive": {
+    "n": 383,
+    "diff": -1.8433864683146266e-07,
+    "lo95": -0.00014239770430808904,
+    "hi95": 0.00014208063833396053,
+    "pass_2sigma_one_sided": false,
+    "direction_ok": false,
+    "MDE_2.8se": 0.0002016437982414284
+   }
+  },
+  "m2": {
+   "TOST_knee_ratio": "not evaluable (knee not localised in both rows of the pair)",
+   "pooled_margin_diff_descriptive": {
+    "n": 415,
+    "diff": 0.0002463452069156141,
+    "lo95": -0.00026990977037383843,
+    "hi95": 0.0007645869883428137,
+    "pass_2sigma_one_sided": false,
+    "direction_ok": true,
+    "MDE_2.8se": 0.0007514240422599675
+   }
+  }
+ },
+ "vjepa2_g_over_L": {
+  "vj2": {
+   "TOST_knee_ratio": "not evaluable (knee not localised in both rows of the pair)",
+   "pooled_margin_diff_descriptive": {
+    "n": 383,
+    "diff": 5.012991845452132e-05,
+    "lo95": -9.990186666384067e-05,
+    "hi95": 0.00021121135618605745,
+    "pass_2sigma_one_sided": false,
+    "direction_ok": true,
+    "MDE_2.8se": 0.00022134222685551416
+   }
+  },
+  "m2": {
+   "TOST_knee_ratio": "not evaluable (knee not localised in both rows of the pair)",
+   "pooled_margin_diff_descriptive": {
+    "n": 415,
+    "diff": 0.00023973038397639632,
+    "lo95": -0.00027866483991404616,
+    "hi95": 0.0007855992288474577,
+    "pass_2sigma_one_sided": false,
+    "direction_ok": true,
+    "MDE_2.8se": 0.0007484101324353317
+   }
+  }
+ },
+ "videomae_L_over_B": {
+  "k400": {
+   "TOST_knee_ratio": "not evaluable (knee not localised in both rows of the pair)",
+   "pooled_margin_diff_descriptive": {
+    "n": 1218,
+    "diff": 0.00010759949879889026,
+    "lo95": -0.001200476502892615,
+    "hi95": 0.0014367758879080194,
+    "pass_2sigma_one_sided": false,
+    "direction_ok": true,
+    "MDE_2.8se": 0.0019011200044759377
+   }
+  },
+  "m2": {
+   "TOST_knee_ratio": "not evaluable (knee not localised in both rows of the pair)",
+   "pooled_margin_diff_descriptive": {
+    "n": 1188,
+    "diff": -5.950103905867246e-05,
+    "lo95": -0.0014349507763730957,
+    "hi95": 0.0013287539634640364,
+    "pass_2sigma_one_sided": false,
+    "direction_ok": false,
+    "MDE_2.8se": 0.0019626283349780975
+   }
+  },
+  "m4": {
+   "TOST_knee_ratio": "not evaluable (knee not localised in both rows of the pair)",
+   "pooled_margin_diff_descriptive": {
+    "n": 881,
+    "diff": 0.0006011974121466127,
+    "lo95": -0.0007559643261278393,
+    "hi95": 0.0020385262576459342,
+    "pass_2sigma_one_sided": false,
+    "direction_ok": true,
+    "MDE_2.8se": 0.0019940198412313815
+   }
+  }
+ }
+}
